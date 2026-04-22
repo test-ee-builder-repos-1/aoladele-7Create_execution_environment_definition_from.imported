@@ -1,0 +1,17 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "00001534-7Create_execution_environment_definition_from.imported "
+  description: "THIS IS MY SECOND TEST1534-7: Create execution environment
+    definition from imported template"
+  tags:
+    - execution-environment
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/managed-by-location: github.com?repo=00001534-7Create_execution_environment_definition_from.imported&owner=test-ee-builder-repos-1
+    ansible.io/scm-provider: github
+    backstage.io/source-template: template:default/self-service_potral_1_2-3-4-5-6-7-8-9-0_22-3-33-4-53-3-0_1534-4
+spec:
+  type: execution-environment
+  owner: user:default/portal-user
+  lifecycle: production
